@@ -1,0 +1,17 @@
+Pesticide ID (PK)	Group (FK)	Name
+1	Neonictoid	Imidacloprid
+2	Neonictoid	Thiamethoxam
+3	Organophosphate	Malathion
+4	Pyrethrin	Cyhalothrin, Total Lambda
+5	Neonictoid	d3 Clothiandin
+6	Neonictoid	Dinotefuran
+7	Neonictoid	Imidacloprid
+8	Organophosphate	Bolstar (Sulprofos)
+9	Organophosphate	Diazinon
+10	Organophosphate	Bifenthrin
+11	Organophosphate	Cyfluthrin
+12	Pyrethrin	Cypermethrin
+13	Pyrethrin	d5-Bifenthrin
+14	Pyrethrin	d5-Fenvalerate
+15	Pyrethrin	Danitol
+16	Pyrethrin	Esfenvalerate
