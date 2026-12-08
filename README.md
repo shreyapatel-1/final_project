@@ -5,6 +5,9 @@ BIO 380: Practical Computing in Science
 Professor Rahil Ryder  
 December 8, 2026  
 
+### Background
+Bioremediation is the process that uses living organisms and biological processes to reduce environmental contaminants. Microorganisms such as bacteria and fungi can help break down certain pollutants but further action is needed to fully remove them. Because pesticides are typically used in soil and water, pollution-removal methods (helps deal with pesticides outbreaks/dangers). Microorganisms such as fungi and bacteria can aid in the breakdown of harmful pesticides—they produce an enzyme that carries out reactions such as oxidation and reduction that change the chemical structure of these harmful substances (Chia et al., 2024).  
+
 ### Research Question and Project Objectives
 The main research objective is how an SQL database can be used to organize and analyze microbial and chemical data to investigate the effectiveness of bioremediators on pesticide remediation. The experimentation is done by creating a bioreactor system that would store the pesticide-eating bacteria and remove pesticide residues from farm wastewater before being released into the ecosystem once more (cited from the ARI_IPM_Project 2023 v2 grant proposal).  
 
